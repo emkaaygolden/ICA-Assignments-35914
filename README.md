@@ -24,5 +24,6 @@ This repository (`ICA-Assignments-35914`) contains the individual assignments fo
  ┣ 📂 Assignment13
  ┣ 📂 Assignment14 (Data Analysis Activity)
  ┣ 📂 Assignment15A
- ┣ 📂 Assignment15B         
+ ┣ 📂 Assignment15B
+ ┣ 📂 Assignment16         
  ┗ 📜 README.md
